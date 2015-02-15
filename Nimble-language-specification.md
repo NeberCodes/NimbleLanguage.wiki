@@ -5,7 +5,7 @@
 Variables are statically-typed, with the exception of using void and recasting to produce a variable with flexibility to store different types of data. The following is a list of primitives: void, int, float, double, char. Nimble also includes the base object: string.
 
 Variables are defined and initialised with the following syntax:
-`int variable = 0;`
+```int variable = 0;````
 
 Arrays are defined and initialised as following:
 `char array[2] = {'a', 'z'};
@@ -31,7 +31,7 @@ The if statement syntax is as following(also shows the use of braces with blocks
 The loops are taken as well from popular constructs found through many well known languages.
 
 For loop has a very different syntactical uses, looping through a condition is as seen below:
-`for(int i = 0;i < 10; i++)
+```for(int i = 0;i < 10; i++)
 {
     //execute code here
 }
