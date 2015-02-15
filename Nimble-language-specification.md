@@ -5,7 +5,9 @@
 Variables are statically-typed, with the exception of using void and recasting to produce a variable with flexibility to store different types of data. The following is a list of primitives: void, int, float, double, char. Nimble also includes the base object: string.
 
 Variables are defined and initialised with the following syntax:
-```int variable = 0;````
+```int variable = 0;
+test;
+lo;```
 
 Arrays are defined and initialised as following:
 `char array[2] = {'a', 'z'};
