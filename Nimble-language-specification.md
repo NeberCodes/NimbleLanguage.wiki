@@ -76,10 +76,11 @@ using io;
 `
 
 Packaging is used to wrap libraries up to be imported from easily. Packaging is shown as below:
-`package io;
+```package io;
 
 //io library code below
-`
+```
+
 ##Functions
 
 Functions are statically-typed, able to return data.
