@@ -90,7 +90,33 @@ An example of a function is seen below which returns a number:
     return (paramOne + paramTwo);
 }
 `
-##Classes, Inheritance, Polymorphism
+##Classes, Inheritance
+
+Classes are very similar to Java constructs using objective-C type properties.
+
+Class definition as found below:
+`
+public Plane
+{
+    property string withProperty model;
+    property string withProperty brand;
+    private string privateString;
+    public string publicString;
+}
+`
+
+property keyword defines a field with getter and setter properties automatically.
+
+Class Inheritance is seen below:
+`
+public Airbus : Plane
+{
+    property int seats;
+}
+`
+Airbus class inherits from the plane class and also adds an additional member: seats.
+
+
 
 ##Error Handling
 
